@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="12" x2="108" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171A33"/>
+      <stop offset="1" stop-color="#10141F"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="32" y1="32" x2="96" y2="94" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#66E6C3"/>
+      <stop offset=".52" stop-color="#57B7FF"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="30" fill="url(#bg)"/>
+  <circle cx="64" cy="64" r="43" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M21 68c14-25 34-39 58-39 11 0 21 3 29 8" fill="none" stroke="url(#orbit)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M107 60c-13 27-34 42-59 42-11 0-21-3-28-8" fill="none" stroke="url(#orbit)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="25" fill="#20253A" stroke="#FFFFFF" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="64" cy="64" r="15" fill="url(#orbit)"/>
+  <circle cx="64" cy="64" r="6" fill="#171A33"/>
+  <path d="M64 49v-9M64 88v-9M49 64h-9M88 64h-9" stroke="#F7F9FC" stroke-width="3" stroke-linecap="round" stroke-opacity=".9"/>
+  <circle cx="108" cy="37" r="7" fill="#66E6C3" stroke="#171A33" stroke-width="3"/>
+  <circle cx="20" cy="94" r="7" fill="#A78BFA" stroke="#171A33" stroke-width="3"/>
+</svg>

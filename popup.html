@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Good Enough</title>
+    <style>
+      :root { color-scheme: dark; font-family: Inter, system-ui, "Segoe UI", sans-serif; }
+      body { width: 320px; margin: 0; padding: 16px; background: #10141f; color: #f7f9fc; }
+      .heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+      h1 { margin: 0; font-size: 16px; }
+      .intro { margin: 0 0 10px; color: #b8c1d1; font-size: 12px; line-height: 1.45; }
+      label.field { display: block; margin: 10px 0 6px; color: #b8c1d1; font-size: 12px; font-weight: 700; }
+      select { width: 100%; box-sizing: border-box; padding: 9px 10px; border: 1px solid #343b4d; border-radius: 8px; background: #1a2030; color: #fff; }
+      .preset-description { min-height: 68px; margin: 8px 0 0; color: #b8c1d1; font-size: 12px; line-height: 1.45; }
+      .switch { display: flex; align-items: center; gap: 8px; margin: 0; color: #fff; cursor: pointer; }
+      .switch input { width: 18px; height: 18px; accent-color: #66e6c3; }
+    </style>
+  </head>
+  <body>
+    <div class="heading">
+      <h1>Good Enough</h1>
+      <label class="switch">
+        <input id="enabled" type="checkbox">
+        <span>Enabled</span>
+      </label>
+    </div>
+    <p class="intro">Choose a playback preset to reduce unnecessary YouTube bandwidth or request the highest quality available.</p>
+    <label class="field" for="preset">Preset</label>
+    <select id="preset">
+      <option value="saver">Data Saver</option>
+      <option value="balanced">Balanced</option>
+      <option value="1080">Cap 1080p</option>
+      <option value="2160">Cap 4K</option>
+      <option value="4320">Cap 8K</option>
+      <option value="highest">Highest Quality</option>
+    </select>
+    <p id="preset-description" class="preset-description"></p>
+    <script src="popup.js"></script>
+  </body>
+</html>
