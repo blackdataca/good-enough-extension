@@ -1,8 +1,13 @@
-# Good Enough
+# <img src="icons/icon48.png" width="32" height="32" alt=""> Good Enough
 
 A lightweight Chrome extension that tries to match YouTube video quality to the size of the video on screen.
 
 Resolution changes are best-effort through YouTube's player API. The extension cannot guarantee the final stream quality or network bitrate.
+
+<p align="center">
+  <img src="images/Screenshot%201%20Overview%20Concept.jpeg" alt="Concept preview of Good Enough comparing video quality across viewport sizes" width="800">
+</p>
+<p align="center"><em>Concept preview; the illustrated interface and bandwidth figures are not measured results.</em></p>
 
 ## What It Does
 - **Viewport-aware quality requests:** Measures the rendered video and DPI-scaling (with a cap) to request a "good enough" resolution instead of automatically pulling higher tiers for small windows.
