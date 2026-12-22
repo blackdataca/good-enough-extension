@@ -5,7 +5,7 @@ A lightweight Chrome extension that tries to match YouTube video quality to the 
 Resolution changes are best-effort through YouTube's player API. The extension cannot guarantee the final stream quality or network bitrate.
 
 <p align="center">
-  <img src="images/Screenshot%201%20Overview%20Concept.jpeg" alt="Concept preview of Good Enough comparing video quality across viewport sizes" width="800">
+  <img src="images/Github%20Overview.jpeg" alt="Concept preview of Good Enough" width="800">
 </p>
 <p align="center"><em>Concept preview; the illustrated interface and bandwidth figures are not measured results.</em></p>
 
