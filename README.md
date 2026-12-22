@@ -25,3 +25,5 @@ Resolution changes are best-effort through YouTube's player API. The extension c
 2. Click **Load unpacked** and select this folder.
 3. Open a YouTube watch page and check **Stats for nerds** to see what YouTube actually delivers.
 
+## License
+Released under the [MIT License](LICENSE). You can reuse or modify the code freely, and it comes with no warranty—especially important since YouTube player APIs and bandwidth behavior are outside this extension's control.

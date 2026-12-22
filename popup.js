@@ -6,7 +6,7 @@
 
   const presetDescriptions = {
     saver: "Data Saver prioritizes lower bitrates over crispness. Ideal for podcasts, interviews, and split-screen tabs where dense detail is unnecessary.",
-    balanced: "Balanced uses the actual <video> box size and HiDPI scaling, avoiding 1080p data in small windows while keeping larger views crisp.",
+    balanced: "Balanced matches the video size on your screen and uses a clear quality without using more data than needed.",
     "1080": "Cap 1080p sets a 1080p ceiling—not a strict floor—to prevent higher-resolution playback on laptops while allowing small embeds to stay lower.",
     "2160": "Cap 4K limits playback to 4K or below. YouTube may choose lower quality based on the video source and your connection.",
     "4320": "Cap 8K limits playback to 8K or below, where 8K formats are available. YouTube may still serve a lower resolution.",
