@@ -20,15 +20,13 @@ Resolution changes are best-effort through YouTube's player API. The extension c
 - **Cap 8K:** Allows the highest supported resolution up to 8K.
 - **Highest Quality:** Requests the highest format YouTube currently offers.
 
-## Honest Limitations
+## Limitations
 - **Not a hard bandwidth cap:** YouTube frequently ignores, resets, or restricts programmatic player API calls (`setPlaybackQuality` / `setPlaybackQualityRange`).
 - **FPS is observational, not a network throttle:** Monitoring frames with `requestVideoFrameCallback` does not reliably force YouTube to stream lower-FPS chunks from the server.
 - **No guarantee of savings:** For strict data caps, use YouTube's built-in quality controls and router/network-level bandwidth limits.
 
-## Load Unpacked in Chrome (Dev Mode)
-1. Open `chrome://extensions` and enable **Developer mode**.
-2. Click **Load unpacked** and select this folder.
-3. Open a YouTube watch page and check **Stats for nerds** to see what YouTube actually delivers.
+## Add to Chrome Based Browser
+[<img src="images/192px.svg" alt="Web Store" width="32"> Google Chrome Web Store](https://chromewebstore.google.com/detail/good-enough/dommjihnkhdfbbpbcjcmkjhgahgghhhf?hl=en-US&authuser=0)
 
 ## License
 Released under the [MIT License](LICENSE). You can reuse or modify the code freely, and it comes with no warranty—especially important since YouTube player APIs and bandwidth behavior are outside this extension's control.
